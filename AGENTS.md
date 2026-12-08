@@ -28,3 +28,6 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+- Styling lives in design tokens and `@utility` classes in `src/styles.css` (single dark theme on `:root`); components use those instead of raw color classes. Why: one place to retheme.
+- Form validation schemas live in `src/lib/*-schema.ts`, separate from components. Why: reusable on the server if the form later gets stored or emailed.
